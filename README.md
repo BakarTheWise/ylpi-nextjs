@@ -41,7 +41,7 @@ Home, About, Programmes, programme details, Events, event details, News, article
 
 Forms perform browser validation and show an honest preview status. They do not send, store, or email personal information. Connect `InterestForm` to an approved backend and update its success/error states before launch. Configure server-side validation, spam protection and approved consent/privacy text when adding that backend. Do not add API secrets to client components.
 
-Programme dates, outcomes, fees, staff profiles, contact details, partners and social URLs are unconfirmed in the supplied design. These placeholders are preserved. The event tabs reflect the provided upcoming demonstration schedule rather than claiming a live event feed.
+Programme dates, outcomes, fees, Board member details, contact details, partners and social URLs are unconfirmed in the supplied design. The About page includes six pending Board profiles and the supplied Technical Staff biographies and portraits. The event tabs reflect the provided upcoming demonstration schedule rather than claiming a live event feed.
 
 The PDF does not expose usable font names/files. Georgia and Arial provide self-contained serif/sans fallbacks; replace `--serif` and `--sans` with licensed original fonts for an exact typographic match. Images are extracted reference assets; confirm publication rights before launch. Layout is responsive and recreated as HTML, not a screenshot.
 
